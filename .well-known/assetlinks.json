@@ -1,0 +1,24 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.up.fit",
+      "sha256_cert_fingerprints": [
+        "DD:E0:E9:A8:EA:57:7D:06:74:7D:46:9D:C0:83:91:12:49:EE:E8:13:71:F1:9E:31:46:1B:6B:3B:75:C8:76:7D",
+        "02:00:6F:F1:CB:47:40:36:53:37:71:3F:DD:7A:A8:25:C6:DA:F5:70:C2:D9:01:46:A5:F8:2A:89:C7:C6:37:D7"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.up.fit.dev",
+      "sha256_cert_fingerprints": [
+        "26:C3:8C:7E:19:AC:B0:70:67:9C:C1:0A:7B:16:FB:DA:D9:CE:FD:23:0F:73:03:32:5A:9B:91:48:92:36:40:67",
+        "81:2C:C2:33:FD:6F:C4:EB:58:23:09:88:C1:C9:0A:44:2F:18:C5:F8:24:46:6F:4E:19:B1:26:DC:77:43:A5:E6"
+      ]
+    }
+  }
+]

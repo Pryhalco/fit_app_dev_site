@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "7V65W45U6T.com.up.fit",
+        "paths": [
+          "/post/*",
+          "/profile*",
+          "/group/*",
+          "/reset-password*"
+        ]
+      },
+      {
+        "appID": "7V65W45U6T.com.up.fit.dev",
+        "paths": [
+          "/post/*",
+          "/profile*",
+          "/group/*",
+          "/reset-password*"
+        ]
+      }
+    ]
+  }
+}
